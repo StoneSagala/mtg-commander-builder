@@ -472,7 +472,7 @@ def build_profile(
         total_mill = sum(classified.get(n, {}).get("mill_count", 0) for n in mill_cards)
         avg_mill = total_mill / len(mill_cards)
 
-    min_lands_keep = 1 if rock_count >= 6 else 2
+    min_lands_keep = 2  # player rule 2026-12-02: 1-land hands are mulligans, even with rocks
 
     # Key cards
     key_hand = key_hand_override if key_hand_override else list(win_cons)
@@ -541,7 +541,7 @@ def evaluate_hand(hand: List[str], profile: dict, classified: Dict[str, dict]) -
     keep_if  = set(profile["keep_if"])
     land_count = sum(1 for c in hand if c in land_set)
 
-    if any(c in keep_if for c in hand) and land_count >= 1:
+    if any(c in keep_if for c in hand) and land_count >= 2:
         return True, "keep"
 
     if land_count < profile["min_lands_keep"]:

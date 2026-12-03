@@ -214,15 +214,18 @@ Targets are not fixed. Calculate in three steps: start with the bracket baseline
 
 Different brackets play completely different games. Start here.
 
-| Package | Bracket 1–2 | Bracket 3 (baseline) | Bracket 4 | Bracket 5 (cEDH) |
+| Package | Bracket 1–2 | Bracket 3 (strong, 1v1 — player default) | Bracket 4 | Bracket 5 (cEDH) |
 |---------|------------|----------------------|-----------|------------------|
-| Lands | 37–38 | 36–38 | 32–36 | 28–33 |
-| Ramp | 10–12 | 8–12 | 8–10 (fast mana prioritized) | 5–8 + fast mana (Mox, Crypt, Vault) |
-| Card draw | 8–10 | 8–10 | 8–10 | 6–8 (cantrips count) |
-| Interaction | 10–12 | 8–10 | 8–12 | 8–12 (counterspells primary) |
+| Lands | 37–38 | 35–38 (default 36, up to 2 MDFC count) | 33–36 | 24–28 |
+| Ramp | 10–12 | 12–14 lasting (rocks, dorks, land ramp; rituals do not count) | 12–16 (fast mana prioritized) | 14–20 incl. rituals and fast mana |
+| Card draw | 8–10 | 8–10 | 8–10 | 6–10 (cantrips count) |
+| Interaction | 10–12 | 12–16 (6+ instant speed at ≤2 MV) | 12–16 | 14–20 (counterspells primary) |
 | Win conditions | 5–7 paths | 5–7 paths | 2–4 paths + tutors | 1–2 lines + 8–10 tutors |
-| Board wipes | 2–3 | 2 minimum | 1–2 | 0–1 (speed beats sweepers) |
-| Tutors | 0–2 | 0–4 | 4–8 | 8–12 |
+| Board wipes | 2–3 | 1–2 | 1–2 | 0–1 (speed beats sweepers) |
+| Tutors | 0–2 | 0–4 | 4–8 | 6–10 |
+| Avg MV (nonland) | — | ≤ 2.5, 35+ cards at 0–2 | ≤ 2.3 | ≈ 2.0, ~49 cards at 0–2 |
+
+Bracket 3–5 numbers are calibrated on 100 EDHTop16 top-16 tournament lists (`docs/tournament-insights.md`). The validator checks the bracket 3 structure targets.
 
 **cEDH (Bracket 5) philosophy is fundamentally different:** the goal is to find and execute 1 win line as fast as possible. More win cons = more dead draws. Tutors replace redundancy. Don't apply Bracket 3 logic to Bracket 4-5 decks.
 
@@ -341,6 +344,12 @@ The generator splits basics evenly by color count. Verify:
 - Does the color split match pip requirements? (e.g., 3 black pips in key cards → more Swamps than Islands)
 - Are there 2–4 utility lands relevant to the strategy?
 - Budget mana base: Command Tower + signets + check lands + basics is sufficient for brackets 2–3
+
+---
+
+## Player Defaults (apply to every build)
+
+Unless the player says otherwise: strong, optimized bracket 3; no stax; best possible land base (no lands that enter tapped in 1v1; in 1-2 color decks no fastlands/checklands/slowlands — use basics, fetches, duals, shocks, pathways and untapped utility lands); never Sylvan Library; always include Sol Ring, Arcane Signet, Lotus Petal and Fellwar Stone; games are 1v1. Choose interaction from `docs/removal-tiers.md` and ramp from `docs/ramp-tiers.md` (tier S/A in the deck's colors first) and use `scripts/fetch-cedh-staples.py --check` and `scripts/fetch-edhtop16.py --check` (tournament play rates) as quality signals. For a commander that appears in cEDH tournaments, `scripts/fetch-edhtop16.py --commander "Name" --compare <decklist>` lists cards the top-16 lists play and the deck does not (skip [GC] beyond the cap, [stax] and [avoid]). Structure targets (strong bracket 3, 1v1): 35–38 lands, default 36 (up to 2 MDFCs count; player rule 2026-12-02 after too many mulligans), 12–14 lasting ramp (rituals do not count), 12–16 interaction with 6+ instant-speed pieces at ≤2 MV, avg nonland MV ≤ 2.5, 35+ cards at 0–2 MV (`docs/tournament-insights.md`). The validator's "Player Rules & Card Quality" section fails on stax / avoid-list cards and warns about weak removal and tapped lands.
 
 ---
 

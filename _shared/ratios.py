@@ -21,34 +21,39 @@ BRACKET_BASELINES = {
         "note": "Precon-level power. More redundancy, fewer tutors.",
     },
     3: {
-        "lands":        (36, 38),
-        "ramp":         (8, 12),
+        "lands":        (35, 38),
+        "ramp":         (12, 14),
         "card_draw":    (8, 10),
-        "interaction":  (8, 10),
-        "board_wipes":  (2, 2),
-        "win_cons":     (5, 7),
+        "interaction":  (12, 16),
+        "board_wipes":  (1, 2),
+        "win_cons":     (4, 6),
         "tutors":       (0, 4),
-        "note": "Synergistic decks. Baseline ratios. Most common bracket.",
+        "note": "Strong, optimized bracket 3 for 1v1 (player default). Low curve (avg MV <= 2.5, 35+ cards at "
+                "0-2 MV), cheap instant-speed interaction. Tournament lists run 25 lands + 15 ramp at avg MV 2.0 "
+                "(deckbuilding/docs/tournament-insights.md); bracket 3 keeps more lands because it has fewer fast-mana "
+                "Game Changers. Player rule 2026-12-02: 36 lands default (up to 2 MDFC count), too many mulligans "
+                "with 30-33 lands.",
     },
     4: {
-        "lands":        (32, 36),
-        "ramp":         (8, 10),
+        "lands":        (33, 36),
+        "ramp":         (12, 16),
         "card_draw":    (8, 10),
-        "interaction":  (8, 12),
+        "interaction":  (12, 16),
         "board_wipes":  (1, 2),
         "win_cons":     (2, 4),
         "tutors":       (4, 8),
         "note": "High power. Tutors replace redundancy. Fast mana prioritized.",
     },
     5: {
-        "lands":        (28, 33),
-        "ramp":         (5, 8),
-        "card_draw":    (6, 8),
-        "interaction":  (8, 12),
+        "lands":        (24, 28),
+        "ramp":         (14, 20),
+        "card_draw":    (6, 10),
+        "interaction":  (14, 20),
         "board_wipes":  (0, 1),
         "win_cons":     (1, 2),
-        "tutors":       (8, 12),
-        "note": "cEDH. Find 1 win line fast. Tutors replace redundancy. Speed > resilience.",
+        "tutors":       (6, 10),
+        "note": "cEDH. Measured on 100 EDHTop16 top-16 lists (2026-11): median 25 lands, 15 ramp + 3 rituals, "
+                "16 interaction (8 counters), 7 tutors, avg MV 2.0. Speed > resilience.",
     },
 }
 

@@ -21,6 +21,12 @@ Checks:
   House Rules:
     - Cross-references the brief's exclude list and house rules against the deck
 
+  Player Rules & Card Quality (_shared/card_quality.json, deckbuilding/docs/removal-tiers.md):
+    - Fails on stax pieces and the player's avoid list (e.g. Sylvan Library, Beast Within)
+    - Warns about tier-B / expensive removal and lands that enter tapped in 1v1, with upgrades
+    - Warns when lands, ramp, interaction or the curve miss the bracket targets (deckbuilding/docs/tournament-insights.md)
+    - Skip with --skip-player-rules when the player explicitly asks for a different style
+
 Usage:
     python deckbuilding/scripts/validate-deck.py --file deckbuilding/brews/meren-draft.md --commander "Meren of Clan Nel Toth" --bracket 3
     python deckbuilding/scripts/validate-deck.py --file brew.md --commander "Atraxa" --bracket 4
@@ -41,6 +47,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "_shared"))
 from freshness import current_rules
 from data_sources import commander_group
 from deck_budget import price_cards, cents
+import card_quality
+from ratios import BRACKET_BASELINES
 
 if sys.stdout.encoding and sys.stdout.encoding.lower() != 'utf-8':
     sys.stdout.reconfigure(encoding='utf-8')
@@ -96,7 +104,8 @@ def fetch_cards_batch(names):
 
     for i in range(0, len(names_list), 75):
         chunk = names_list[i:i + 75]
-        payload = json.dumps({"identifiers": [{"name": n} for n in chunk]}).encode("utf-8")
+        # Split / double-faced cards resolve reliably by their front-face name.
+        payload = json.dumps({"identifiers": [{"name": n.split(" // ")[0]} for n in chunk]}).encode("utf-8")
         time.sleep(0.1)
         req = urllib.request.Request(
             f"{SCRYFALL_BASE}/cards/collection",
@@ -111,10 +120,12 @@ def fetch_cards_batch(names):
             data = json.loads(resp.read().decode("utf-8"))
         for card in data.get("data", []):
             found[card["name"].lower()] = card
+            # Double-faced / split cards: also resolve by the front-face name.
+            found.setdefault(card["name"].split(" // ")[0].lower(), card)
 
     result = []
     for name in names_list:
-        card = found.get(name.lower())
+        card = found.get(name.lower()) or found.get(name.split(" // ")[0].lower())
         result.append(card if card else {"_not_found": True, "name": name})
     return result
 
@@ -352,6 +363,34 @@ def check_budget(cards_data, budget_limit):
     }
 
 
+def check_card_quality(cards_data, identity, enabled=True):
+    if not enabled:
+        return {"pass": True, "warnings": [], "detail": "Skipped (--skip-player-rules)"}
+    result = card_quality.review(cards_data, identity)
+    lines = card_quality.summary(result)
+    staples = len(result["cedh_staples"])
+    if not lines:
+        detail = f"No stax, no avoid-list cards, removal and lands look optimal ✓ (cEDH staples in deck: {staples})"
+    else:
+        detail = f"{len(lines)} finding(s) (cEDH staples in deck: {staples})"
+    result.update({"warnings": lines, "detail": detail})
+    return result
+
+
+def check_structure(cards_data, card_names, bracket, enabled=True):
+    """Lands, ramp, interaction and curve against the bracket targets (warnings only)."""
+    curve = card_quality.load_data().get('structure', {}).get(str(bracket))
+    if not enabled or not curve:
+        return {"pass": True, "warnings": [], "detail": "Skipped" + (" (--skip-player-rules)" if not enabled else f" (no targets for bracket {bracket})")}
+    base = BRACKET_BASELINES[bracket]
+    targets = {"lands": base["lands"], "ramp": base["ramp"], "interaction": base["interaction"], **curve}
+    s = card_quality.structure(cards_data, card_names, targets)
+    mdfc = f" (+{s['mdfc_land']} MDFC)" if s["mdfc_land"] else ""
+    detail = (f"Lands {s['land']}{mdfc} · Ramp {s['ramp']} (+{s['ritual']} rituals) · Interaction {s['interaction']} "
+              f"({s['cheap_interaction']} cheap instant, {s['free']} free) · Avg MV {s['avg_mv']} · 0-2 MV: {s['cheap']}")
+    return {"pass": True, "warnings": s["warnings"], "detail": detail, "counts": {k: v for k, v in s.items() if k != "warnings"}}
+
+
 def check_not_found(cards_data):
     missing = [c["name"] for c in cards_data if c.get("_not_found")]
     return missing
@@ -384,6 +423,9 @@ def print_report(commander_name, bracket, results, not_found):
         ("House Rules", [
             ("Exclude list",      results["house_rules"]),
         ]),
+        ("Player Rules & Card Quality", [
+            ("Quality review",    results["card_quality"]),
+        ] + ([("Deck structure", results["structure"])] if "structure" in results else []) if "card_quality" in results else []),
         ("Budget", [
             ("Budget",            results["budget"]),
         ]),
@@ -391,10 +433,16 @@ def print_report(commander_name, bracket, results, not_found):
 
     all_passed = all(r["pass"] for r in results.values())
     for section_name, checks in sections:
+        if not checks:
+            continue
         print(f"\n  [{section_name}]")
         for label, result in checks:
             s = status(result["pass"])
+            if result["pass"] and result.get("warnings"):
+                s = "⚠ WARN"
             print(f"  {s}  {label}: {result['detail']}")
+            for line in result.get("warnings", []):
+                print(f"         → {line}")
             if not result["pass"]:
                 all_passed = False
                 # Print sub-details for violations
@@ -439,6 +487,8 @@ def main():
     parser.add_argument("--budget", type=float, default=None, metavar="USD",
                         help="Budget limit in USD (e.g. 150). Reports total price; fails if over limit.")
     parser.add_argument("--format", choices=["text", "json"], default="text")
+    parser.add_argument("--skip-player-rules", action="store_true",
+                        help="Skip the player's default rules (no stax, avoid list, removal/land quality)")
     args = parser.parse_args()
     if args.budget is not None and cents(args.budget) is None:
         parser.error("Budget must be a finite nonnegative amount, or omitted for no limit.")
@@ -486,6 +536,8 @@ def main():
             "mass_land_denial":    check_mass_land_denial(card_names, args.bracket, cards_data + group),
             "house_rules":         check_house_rules(card_names, args.exclude),
             "budget":              check_budget(budget_cards, args.budget),
+            "card_quality":        check_card_quality(cards_data, commander_card["color_identity"], not args.skip_player_rules),
+            "structure":           check_structure(cards_data, card_names, args.bracket, not args.skip_player_rules),
         }
         not_found = check_not_found(cards_data)
         results["card_resolution"] = {"pass": not not_found, "detail": "All card names resolved" if not not_found else f"Unresolved cards: {not_found}"}
