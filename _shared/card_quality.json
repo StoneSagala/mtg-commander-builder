@@ -1,0 +1,893 @@
+{
+  "_about": "Card-quality reference for deck review. Removal tiers follow cEDH play patterns (cheap, instant speed, exile, free spells) adjusted for 1v1 Commander. Tiers: S = cEDH staple / best in slot, A = strong, B = playable but replace when possible. Colors are color identity letters. Edit by hand; run tests after changes.",
+  "removal": {
+    "Swords to Plowshares": {
+      "tier": "S",
+      "colors": "W",
+      "note": "1 mana instant exile"
+    },
+    "Path to Exile": {
+      "tier": "S",
+      "colors": "W",
+      "note": "1 mana instant exile"
+    },
+    "Solitude": {
+      "tier": "S",
+      "colors": "W",
+      "note": "free evoke exile, also a body"
+    },
+    "March of Otherworldly Light": {
+      "tier": "A",
+      "colors": "W",
+      "note": "instant exile, scales, can pitch cards"
+    },
+    "Prismatic Ending": {
+      "tier": "A",
+      "colors": "W",
+      "note": "cheap exile of any nonland permanent"
+    },
+    "Fateful Absence": {
+      "tier": "A",
+      "colors": "W",
+      "note": "2 mana instant, any creature or planeswalker"
+    },
+    "Portable Hole": {
+      "tier": "B",
+      "colors": "W",
+      "note": "cheap, only mana value 2 or less"
+    },
+    "Pongify": {
+      "tier": "S",
+      "colors": "U",
+      "note": "1 mana instant; the 3/3 matters little against real threats"
+    },
+    "Rapid Hybridization": {
+      "tier": "S",
+      "colors": "U",
+      "note": "1 mana instant; the 3/3 matters little against real threats"
+    },
+    "Snap": {
+      "tier": "A",
+      "colors": "U",
+      "note": "free bounce, untaps lands"
+    },
+    "Into the Flood Maw": {
+      "tier": "A",
+      "colors": "U",
+      "note": "1 mana instant bounce"
+    },
+    "Cyclonic Rift": {
+      "tier": "S",
+      "colors": "U",
+      "note": "Game Changer; one-sided overload in 1v1"
+    },
+    "Fatal Push": {
+      "tier": "S",
+      "colors": "B",
+      "note": "1 mana instant"
+    },
+    "Snuff Out": {
+      "tier": "S",
+      "colors": "B",
+      "note": "free instant"
+    },
+    "Deadly Rollick": {
+      "tier": "S",
+      "colors": "B",
+      "note": "free exile while your commander is out"
+    },
+    "Infernal Grasp": {
+      "tier": "A",
+      "colors": "B",
+      "note": "2 mana instant, any creature"
+    },
+    "Feed the Swarm": {
+      "tier": "A",
+      "colors": "B",
+      "note": "2 mana, creature or enchantment"
+    },
+    "Cut Down": {
+      "tier": "A",
+      "colors": "B",
+      "note": "1 mana instant, small creatures"
+    },
+    "Bloodchief's Thirst": {
+      "tier": "A",
+      "colors": "B",
+      "note": "1 or 4 mana, flexible"
+    },
+    "Dismember": {
+      "tier": "S",
+      "colors": "B",
+      "note": "1 mana via life, -5/-5"
+    },
+    "Toxic Deluge": {
+      "tier": "S",
+      "colors": "B",
+      "note": "best board wipe"
+    },
+    "Lightning Bolt": {
+      "tier": "S",
+      "colors": "R",
+      "note": "1 mana instant"
+    },
+    "Chain Lightning": {
+      "tier": "A",
+      "colors": "R",
+      "note": "1 mana sorcery"
+    },
+    "Abrade": {
+      "tier": "A",
+      "colors": "R",
+      "note": "creature or artifact"
+    },
+    "Fury": {
+      "tier": "S",
+      "colors": "R",
+      "note": "free evoke, splits damage"
+    },
+    "Pyroblast": {
+      "tier": "S",
+      "colors": "R",
+      "note": "1 mana answer to blue spells and permanents"
+    },
+    "Red Elemental Blast": {
+      "tier": "S",
+      "colors": "R",
+      "note": "1 mana answer to blue"
+    },
+    "Nature's Claim": {
+      "tier": "S",
+      "colors": "G",
+      "note": "1 mana artifact/enchantment"
+    },
+    "Force of Vigor": {
+      "tier": "S",
+      "colors": "G",
+      "note": "free artifact/enchantment removal"
+    },
+    "Tear Asunder": {
+      "tier": "A",
+      "colors": "G",
+      "note": "kicker exiles anything"
+    },
+    "Assassin's Trophy": {
+      "tier": "S",
+      "colors": "BG",
+      "note": "2 mana instant, any permanent"
+    },
+    "Abrupt Decay": {
+      "tier": "S",
+      "colors": "BG",
+      "note": "uncounterable, cheap permanents"
+    },
+    "Anguished Unmaking": {
+      "tier": "A",
+      "colors": "WB",
+      "note": "instant exile, any nonland permanent"
+    },
+    "Vindicate": {
+      "tier": "A",
+      "colors": "WB",
+      "note": "3 mana sorcery, any permanent"
+    },
+    "Despark": {
+      "tier": "A",
+      "colors": "WB",
+      "note": "2 mana instant exile, mana value 4+"
+    },
+    "Utter End": {
+      "tier": "B",
+      "colors": "WB",
+      "note": "4 mana instant exile; fine but expensive"
+    },
+    "Fire Covenant": {
+      "tier": "S",
+      "colors": "BR",
+      "note": "3 mana one-sided board wipe"
+    },
+    "Kolaghan's Command": {
+      "tier": "A",
+      "colors": "BR",
+      "note": "2-for-1 instant"
+    },
+    "Fire // Ice": {
+      "tier": "A",
+      "colors": "UR",
+      "note": "flexible, cantrip mode"
+    },
+    "Fiery Confluence": {
+      "tier": "A",
+      "colors": "R",
+      "note": "flexible: artifact removal, damage or burn to face"
+    },
+    "Brotherhood's End": {
+      "tier": "A",
+      "colors": "R",
+      "note": "one-sided-ish sweeper of small creatures or artifacts"
+    },
+    "Pest Control": {
+      "tier": "A",
+      "colors": "WB",
+      "note": "cheap sweeper of small nonland permanents"
+    },
+    "Deadly Alliance": {
+      "tier": "A",
+      "colors": "B",
+      "note": "party: costs 1 less per party member, 1 mana with a full party"
+    },
+    "Damning Verdict": {
+      "tier": "A",
+      "colors": "W",
+      "note": "board wipe that spares creatures with counters"
+    },
+    "Austere Command": {
+      "tier": "A",
+      "colors": "W",
+      "note": "modal board wipe that can spare your own permanents"
+    },
+    "Prismari Command": {
+      "tier": "B",
+      "colors": "UR",
+      "note": "flexible but 3 mana"
+    },
+    "Chaos Warp": {
+      "tier": "B",
+      "colors": "R",
+      "note": "random replacement can backfire; prefer cheaper red answers"
+    },
+    "Murder": {
+      "tier": "B",
+      "colors": "B",
+      "note": "3 mana; Infernal Grasp is strictly better"
+    },
+    "Hero's Downfall": {
+      "tier": "B",
+      "colors": "B",
+      "note": "3 mana; prefer 1-2 mana removal"
+    },
+    "Swan Song": {
+      "tier": "S",
+      "colors": "U",
+      "note": "1 mana instant counter for instants, sorceries and enchantments (EDHTop16 74%)"
+    },
+    "An Offer You Can't Refuse": {
+      "tier": "S",
+      "colors": "U",
+      "note": "1 mana hard counter for noncreature spells (EDHTop16 61%)"
+    },
+    "Force of Negation": {
+      "tier": "S",
+      "colors": "U",
+      "note": "free on the opponent's turn, noncreature spells"
+    },
+    "Mana Drain": {
+      "tier": "S",
+      "colors": "U",
+      "note": "2 mana hard counter that ramps you next turn"
+    },
+    "Deflecting Swat": {
+      "tier": "S",
+      "colors": "R",
+      "note": "free with your commander out; redirects removal or a counter (EDHTop16 84%)"
+    },
+    "Flusterstorm": {
+      "tier": "A",
+      "colors": "U",
+      "note": "1 mana counter for instants/sorceries, hard to pay around"
+    },
+    "Mental Misstep": {
+      "tier": "A",
+      "colors": "U",
+      "note": "free answer to 1-mana spells (tutors, rituals, removal)"
+    },
+    "Mindbreak Trap": {
+      "tier": "A",
+      "colors": "U",
+      "note": "free once the opponent casts 3 spells in a turn; exiles them"
+    },
+    "Pact of Negation": {
+      "tier": "A",
+      "colors": "U",
+      "note": "free hard counter; pay 3UU on your next upkeep"
+    },
+    "Dispel": {
+      "tier": "A",
+      "colors": "U",
+      "note": "1 mana counter for instants"
+    },
+    "Flare of Denial": {
+      "tier": "A",
+      "colors": "U",
+      "note": "free by sacrificing a nontoken creature"
+    },
+    "Chain of Vapor": {
+      "tier": "A",
+      "colors": "U",
+      "note": "1 mana instant bounce for any nonland permanent"
+    },
+    "Snapback": {
+      "tier": "A",
+      "colors": "U",
+      "note": "free creature bounce (exile a blue card)"
+    },
+    "Pyrokinesis": {
+      "tier": "A",
+      "colors": "R",
+      "note": "free: 4 damage divided among creatures"
+    }
+  },
+  "avoid": {
+    "Beast Within": "3 mana and gives the single opponent a 3/3 in 1v1; play cheaper colored removal",
+    "Generous Gift": "3 mana and gives the single opponent a 3/3 in 1v1; play cheaper colored removal",
+    "Sylvan Library": "player rule: never play Sylvan Library",
+    "Paradise Druid": "player rejected it: no synergy, weak",
+    "Lotus Cobra": "player rejected it outside landfall decks",
+    "Dryad of the Ilysian Grove": "player rejected it: no synergy, weak",
+    "Training Center": "enters tapped in 1v1 (needs two or more opponents)",
+    "Sea of Clouds": "enters tapped in 1v1 (needs two or more opponents)",
+    "Rejuvenating Springs": "enters tapped in 1v1 (needs two or more opponents)",
+    "Chromatic Lantern": "player rejected it: slow 3-mana rock",
+    "Counterspell": "player rates it weak (2026-11-18); use Swan Song, An Offer You Can't Refuse, Mana Drain or Force of Negation",
+    "Heroic Intervention": "player rates it weak (2026-11-18); protect with Inspiring Call, Flawless Maneuver or Deflecting Swat style cards"
+  },
+  "stax": [
+    "Opposition Agent",
+    "Drannith Magistrate",
+    "Grand Abolisher",
+    "Narset, Parter of Veils",
+    "Rule of Law",
+    "Deafening Silence",
+    "Archon of Emeria",
+    "Eidolon of Rhetoric",
+    "Ethersworn Canonist",
+    "Blood Moon",
+    "Back to Basics",
+    "Winter Orb",
+    "Static Orb",
+    "Stony Silence",
+    "Collector Ouphe",
+    "Null Rod",
+    "Cursed Totem",
+    "Hushbringer",
+    "Linvala, Keeper of Silence",
+    "Dauthi Voidwalker",
+    "Hullbreacher",
+    "Aven Mindcensor",
+    "Thalia, Guardian of Thraben",
+    "Kataki, War's Wage",
+    "Mangara, the Diplomat",
+    "Teferi, Time Raveler",
+    "Tergrid, God of Fright",
+    "Notion Thief",
+    "Collector's Cage",
+    "Sphere of Resistance",
+    "Thorn of Amethyst",
+    "Glowrider",
+    "Lodestone Golem",
+    "Torpor Orb",
+    "Hushwing Gryff",
+    "Root Maze",
+    "Kismet",
+    "Authority of the Consuls",
+    "Aura of Silence"
+  ],
+  "always_include": [
+    "Sol Ring",
+    "Arcane Signet",
+    "Lotus Petal",
+    "Fellwar Stone"
+  ],
+  "ramp": {
+    "Sol Ring": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "",
+      "note": "cEDH top staple"
+    },
+    "Lotus Petal": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "",
+      "note": "cEDH top staple"
+    },
+    "Arcane Signet": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "",
+      "note": "cEDH top staple"
+    },
+    "Fellwar Stone": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "",
+      "note": "cEDH top staple"
+    },
+    "Talisman of Dominance": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "UB",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Talisman of Indulgence": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "BR",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Talisman of Creativity": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "UR",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Talisman of Progress": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "WU",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Talisman of Curiosity": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "GU",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Talisman of Hierarchy": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "WB",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Talisman of Impulse": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "RG",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Talisman of Conviction": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "RW",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Talisman of Resilience": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "BG",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Talisman of Unity": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "GW",
+      "note": "2-mana rock that taps for both colors; cEDH staple"
+    },
+    "Mox Amber": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "",
+      "note": "only in decks with many legends",
+      "conditional": true
+    },
+    "Azorius Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "WU",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Dimir Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "UB",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Rakdos Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "BR",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Gruul Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "RG",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Selesnya Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "GW",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Orzhov Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "WB",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Izzet Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "UR",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Golgari Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "BG",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Boros Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "RW",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Simic Signet": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "GU",
+      "note": "solid 2-mana rock; Talisman of the same pair is better"
+    },
+    "Relic of Legends": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "",
+      "note": "legend decks: taps legends for mana",
+      "conditional": true
+    },
+    "Springleaf Drum": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "",
+      "note": "turns a creature into mana; good with dorks"
+    },
+    "Mind Stone": {
+      "tier": "B",
+      "kind": "artifact",
+      "colors": "",
+      "note": "colorless 2-mana rock; replace with Talisman/Signet/Fellwar Stone"
+    },
+    "Thought Vessel": {
+      "tier": "B",
+      "kind": "artifact",
+      "colors": "",
+      "note": "colorless 2-mana rock; replace with Talisman/Signet/Fellwar Stone"
+    },
+    "Everflowing Chalice": {
+      "tier": "B",
+      "kind": "artifact",
+      "colors": "",
+      "note": "colorless 2-mana rock; replace with Talisman/Signet/Fellwar Stone"
+    },
+    "Commander's Sphere": {
+      "tier": "B",
+      "kind": "artifact",
+      "colors": "",
+      "note": "3+ mana rock; too slow"
+    },
+    "Coalition Relic": {
+      "tier": "B",
+      "kind": "artifact",
+      "colors": "",
+      "note": "3+ mana rock; too slow"
+    },
+    "Astral Cornucopia": {
+      "tier": "B",
+      "kind": "artifact",
+      "colors": "",
+      "note": "3+ mana rock; too slow"
+    },
+    "Gilded Lotus": {
+      "tier": "B",
+      "kind": "artifact",
+      "colors": "",
+      "note": "3+ mana rock; too slow"
+    },
+    "Worn Powerstone": {
+      "tier": "B",
+      "kind": "artifact",
+      "colors": "",
+      "note": "3+ mana rock; too slow"
+    },
+    "Hedron Archive": {
+      "tier": "B",
+      "kind": "artifact",
+      "colors": "",
+      "note": "3+ mana rock; too slow"
+    },
+    "Mana Vault": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "",
+      "note": "Game Changer: only if a GC slot is free",
+      "game_changer": true
+    },
+    "Chrome Mox": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "",
+      "note": "Game Changer: only if a GC slot is free",
+      "game_changer": true
+    },
+    "Mox Diamond": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "",
+      "note": "Game Changer: only if a GC slot is free",
+      "game_changer": true
+    },
+    "Grim Monolith": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "",
+      "note": "Game Changer: only if a GC slot is free",
+      "game_changer": true
+    },
+    "Lion's Eye Diamond": {
+      "tier": "S",
+      "kind": "artifact",
+      "colors": "",
+      "note": "Game Changer: only if a GC slot is free",
+      "game_changer": true
+    },
+    "Birds of Paradise": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Noble Hierarch": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Ignoble Hierarch": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Delighted Halfling": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Deathrite Shaman": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "BG",
+      "note": "cEDH-played mana creature"
+    },
+    "Llanowar Elves": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Elvish Mystic": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Fyndhorn Elves": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Avacyn's Pilgrim": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Elves of Deep Shadow": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Bloom Tender": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Faeburrow Elder": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "GW",
+      "note": "cEDH-played mana creature"
+    },
+    "Enduring Vitality": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "G",
+      "note": "cEDH-played mana creature"
+    },
+    "Tinder Wall": {
+      "tier": "S",
+      "kind": "dork",
+      "colors": "R",
+      "note": "cEDH-played mana creature"
+    },
+    "Biophagus": {
+      "tier": "A",
+      "kind": "dork",
+      "colors": "G",
+      "note": "dork that adds +1/+1 counters; great in counter decks"
+    },
+    "Incubation Druid": {
+      "tier": "A",
+      "kind": "dork",
+      "colors": "G",
+      "note": "needs a counter to make 3 mana"
+    },
+    "Kami of Whispered Hopes": {
+      "tier": "A",
+      "kind": "dork",
+      "colors": "G",
+      "note": "counter-deck mana engine"
+    },
+    "Command Tower": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "multicolor staple"
+    },
+    "City of Brass": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "multicolor staple"
+    },
+    "Mana Confluence": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "multicolor staple"
+    },
+    "Boseiju, Who Endures": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "untapped utility land"
+    },
+    "Otawara, Soaring City": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "untapped utility land"
+    },
+    "Takenuma, Abandoned Mire": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "untapped utility land"
+    },
+    "Eiganjo, Seat of the Empire": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "untapped utility land"
+    },
+    "Sokenzan, Crucible of Defiance": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "untapped utility land"
+    },
+    "Urza's Saga": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "untapped utility land"
+    },
+    "Cavern of Souls": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "untapped utility land"
+    },
+    "Gaea's Cradle": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "Game Changer: only if a GC slot is free",
+      "game_changer": true
+    },
+    "Ancient Tomb": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "Game Changer: only if a GC slot is free",
+      "game_changer": true
+    },
+    "Serra's Sanctum": {
+      "tier": "S",
+      "kind": "land",
+      "colors": "",
+      "note": "Game Changer: only if a GC slot is free",
+      "game_changer": true
+    },
+    "Exotic Orchard": {
+      "tier": "B",
+      "kind": "land",
+      "colors": "",
+      "note": "depends on the single opponent's colors / opening hand in 1v1"
+    },
+    "Gemstone Caverns": {
+      "tier": "B",
+      "kind": "land",
+      "colors": "",
+      "note": "depends on the single opponent's colors / opening hand in 1v1 (in all 100 EDHTop16 top-16 lists, but those are four-player games where you rarely start)"
+    },
+    "Mox Opal": {
+      "tier": "A",
+      "kind": "artifact",
+      "colors": "",
+      "note": "artifact decks only (metalcraft); EDHTop16 70/100 lists",
+      "conditional": true
+    },
+    "Simian Spirit Guide": {
+      "tier": "A",
+      "kind": "ritual",
+      "colors": "R",
+      "note": "storm/spellslinger burst mana; costs a card",
+      "conditional": true
+    },
+    "Elvish Spirit Guide": {
+      "tier": "A",
+      "kind": "ritual",
+      "colors": "G",
+      "note": "combo burst mana; costs a card",
+      "conditional": true
+    },
+    "Dark Ritual": {
+      "tier": "A",
+      "kind": "ritual",
+      "colors": "B",
+      "note": "storm/combo burst mana",
+      "conditional": true
+    },
+    "Rite of Flame": {
+      "tier": "A",
+      "kind": "ritual",
+      "colors": "R",
+      "note": "storm/spellslinger burst mana",
+      "conditional": true
+    }
+  },
+  "structure": {
+    "_about": "Curve targets per bracket; land/ramp/interaction ranges come from _shared/ratios.py. Bracket 3 = strong 1v1 player default. Source: deckbuilding/docs/tournament-insights.md",
+    "3": {
+      "cheap_interaction_min": 6,
+      "avg_mv_max": 2.5,
+      "cheap_min": 35,
+      "expensive_mv": 6,
+      "expensive_max_without_ramp": 2,
+      "heavy_ramp": 16
+    },
+    "4": {
+      "cheap_interaction_min": 8,
+      "avg_mv_max": 2.3,
+      "cheap_min": 40,
+      "expensive_mv": 6,
+      "expensive_max_without_ramp": 1,
+      "heavy_ramp": 16
+    },
+    "5": {
+      "cheap_interaction_min": 10,
+      "avg_mv_max": 2.1,
+      "cheap_min": 45,
+      "expensive_mv": 5,
+      "expensive_max_without_ramp": 2,
+      "heavy_ramp": 18
+    }
+  }
+}

@@ -12,6 +12,8 @@ Before a deck task, run `python3 _system/refresh-data.py`; stop rules-dependent 
 | Diagnose providers / recover from data failure | `_shared/data-sources.md` |
 | Review repairs and remaining limits | `_system/audits/2026-11-12-reliability-followup.md` (original incident: `2026-11-12-audit.md`) |
 | Update current data / review expiry policy | `_system/refresh-data.py`, `_system/data-policy.json` |
+| Choose removal / ramp, check card quality and player defaults | `deckbuilding/docs/removal-tiers.md`, `deckbuilding/docs/ramp-tiers.md`, `_shared/card_quality.json`, `deckbuilding/scripts/fetch-cedh-staples.py` |
+| Tournament benchmarks: deck structure targets, what wins cEDH events, compare a deck with top-16 lists | `deckbuilding/docs/tournament-insights.md`, `deckbuilding/scripts/fetch-edhtop16.py`, `_shared/ratios.py` |
 | Run regression checks | `python3 -m unittest discover -s tests -v` |
 | Recheck live connections | `python3 _system/audit-connections.py` |
 
