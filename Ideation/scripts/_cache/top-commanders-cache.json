@@ -1,507 +1,507 @@
 {
-  "fetched_at": "2026-11-12T17:13:21.690781+00:00",
+  "fetched_at": "2026-12-05T18:45:17.692932+00:00",
   "source": "https://json.edhrec.com/pages/commanders/year.json",
   "period": "year",
   "count": 100,
   "commanders": [
     {
       "name": "Y'shtola, Night's Blessed",
-      "decks": 59532,
+      "decks": 61626,
       "rank": 1
     },
     {
       "name": "Edgar Markov",
-      "decks": 52713,
+      "decks": 53402,
       "rank": 2
     },
     {
       "name": "The Ur-Dragon",
-      "decks": 51757,
+      "decks": 52256,
       "rank": 3
     },
     {
       "name": "Atraxa, Praetors' Voice",
-      "decks": 46235,
+      "decks": 46943,
       "rank": 4
     },
     {
       "name": "Krenko, Mob Boss",
-      "decks": 45203,
+      "decks": 45601,
       "rank": 5
     },
     {
       "name": "Vivi Ornitier",
-      "decks": 43933,
+      "decks": 45463,
       "rank": 6
     },
     {
-      "name": "Sauron, the Dark Lord",
-      "decks": 41504,
+      "name": "Teval, the Balanced Scale",
+      "decks": 42572,
       "rank": 7
     },
     {
-      "name": "Teval, the Balanced Scale",
-      "decks": 41280,
+      "name": "Sauron, the Dark Lord",
+      "decks": 42488,
       "rank": 8
     },
     {
       "name": "Kaalia of the Vast",
-      "decks": 41059,
+      "decks": 41636,
       "rank": 9
     },
     {
       "name": "Fire Lord Azula",
-      "decks": 40295,
+      "decks": 41616,
       "rank": 10
     },
     {
       "name": "Giada, Font of Hope",
-      "decks": 39557,
+      "decks": 40440,
       "rank": 11
     },
     {
       "name": "Pantlaza, Sun-Favored",
-      "decks": 38151,
+      "decks": 38765,
       "rank": 12
     },
     {
       "name": "Ms. Bumbleflower",
-      "decks": 38021,
+      "decks": 38598,
       "rank": 13
     },
     {
-      "name": "Lathril, Blade of the Elves",
-      "decks": 36457,
+      "name": "Toph, the First Metalbender",
+      "decks": 36653,
       "rank": 14
     },
     {
-      "name": "Toph, the First Metalbender",
-      "decks": 35401,
+      "name": "Lathril, Blade of the Elves",
+      "decks": 36448,
       "rank": 15
     },
     {
-      "name": "The Wise Mothman",
-      "decks": 34766,
+      "name": "Hearthhull, the Worldseed",
+      "decks": 35469,
       "rank": 16
     },
     {
-      "name": "Jodah, the Unifier",
-      "decks": 34547,
+      "name": "The Wise Mothman",
+      "decks": 35344,
       "rank": 17
     },
     {
-      "name": "Hearthhull, the Worldseed",
-      "decks": 33996,
+      "name": "Jodah, the Unifier",
+      "decks": 35256,
       "rank": 18
     },
     {
       "name": "Cloud, Ex-SOLDIER",
-      "decks": 33969,
+      "decks": 35114,
       "rank": 19
     },
     {
       "name": "Kefka, Court Mage",
-      "decks": 33336,
+      "decks": 34296,
       "rank": 20
     },
     {
-      "name": "Nekusar, the Mindrazer",
-      "decks": 32860,
+      "name": "Sephiroth, Fabled SOLDIER",
+      "decks": 33609,
       "rank": 21
     },
     {
-      "name": "Sephiroth, Fabled SOLDIER",
-      "decks": 32588,
+      "name": "Nekusar, the Mindrazer",
+      "decks": 33367,
       "rank": 22
     },
     {
       "name": "Kenrith, the Returned King",
-      "decks": 32337,
+      "decks": 32976,
       "rank": 23
     },
     {
-      "name": "Yuriko, the Tiger's Shadow",
-      "decks": 31753,
+      "name": "Isshin, Two Heavens as One",
+      "decks": 31991,
       "rank": 24
     },
     {
-      "name": "Isshin, Two Heavens as One",
-      "decks": 31505,
+      "name": "Yuriko, the Tiger's Shadow",
+      "decks": 31985,
       "rank": 25
     },
     {
       "name": "Baylen, the Haymaker",
-      "decks": 29947,
+      "decks": 29756,
       "rank": 26
     },
     {
-      "name": "Valgavoth, Harrower of Souls",
-      "decks": 29269,
+      "name": "Hashaton, Scarab's Fist",
+      "decks": 29681,
       "rank": 27
     },
     {
-      "name": "Miirym, Sentinel Wyrm",
-      "decks": 28929,
+      "name": "Ashling, the Limitless",
+      "decks": 29396,
       "rank": 28
     },
     {
-      "name": "Hashaton, Scarab's Fist",
-      "decks": 28725,
+      "name": "Valgavoth, Harrower of Souls",
+      "decks": 29388,
       "rank": 29
     },
     {
-      "name": "Chatterfang, Squirrel General",
-      "decks": 28328,
+      "name": "Miirym, Sentinel Wyrm",
+      "decks": 29154,
       "rank": 30
     },
     {
-      "name": "Ashling, the Limitless",
-      "decks": 28285,
+      "name": "Chatterfang, Squirrel General",
+      "decks": 28725,
       "rank": 31
     },
     {
-      "name": "Ulalek, Fused Atrocity",
-      "decks": 28175,
+      "name": "Frodo, Adventurous Hobbit // Sam, Loyal Attendant",
+      "decks": 28414,
       "rank": 32
     },
     {
-      "name": "Frodo, Adventurous Hobbit // Sam, Loyal Attendant",
-      "decks": 27974,
+      "name": "Ulalek, Fused Atrocity",
+      "decks": 28400,
       "rank": 33
     },
     {
-      "name": "Esika, God of the Tree",
-      "decks": 26913,
+      "name": "Bello, Bard of the Brambles",
+      "decks": 27161,
       "rank": 34
     },
     {
-      "name": "Bello, Bard of the Brambles",
-      "decks": 26710,
+      "name": "Esika, God of the Tree",
+      "decks": 27154,
       "rank": 35
     },
     {
       "name": "Hakbal of the Surging Soul",
-      "decks": 25773,
+      "decks": 26118,
       "rank": 36
     },
     {
-      "name": "Muldrotha, the Gravetide",
-      "decks": 25728,
+      "name": "Rin and Seri, Inseparable",
+      "decks": 25976,
       "rank": 37
     },
     {
-      "name": "Rin and Seri, Inseparable",
-      "decks": 25674,
+      "name": "Muldrotha, the Gravetide",
+      "decks": 25870,
       "rank": 38
     },
     {
       "name": "Glarb, Calamity's Augur",
-      "decks": 24868,
+      "decks": 25117,
       "rank": 39
     },
     {
       "name": "Maralen, Fae Ascendant",
-      "decks": 24060,
+      "decks": 24856,
       "rank": 40
     },
     {
-      "name": "Animar, Soul of Elements",
-      "decks": 24059,
+      "name": "Kuja, Genome Sorcerer",
+      "decks": 24666,
       "rank": 41
     },
     {
-      "name": "Kuja, Genome Sorcerer",
-      "decks": 23872,
+      "name": "Animar, Soul of Elements",
+      "decks": 24381,
       "rank": 42
     },
     {
-      "name": "Arcades, the Strategist",
-      "decks": 23503,
+      "name": "Ureni of the Unwritten",
+      "decks": 23905,
       "rank": 43
     },
     {
-      "name": "Aragorn, the Uniter",
-      "decks": 23501,
+      "name": "Tidus, Yuna's Guardian",
+      "decks": 23863,
       "rank": 44
     },
     {
-      "name": "Mr. House, President and CEO",
-      "decks": 23354,
+      "name": "Aragorn, the Uniter",
+      "decks": 23810,
       "rank": 45
     },
     {
-      "name": "Ureni of the Unwritten",
-      "decks": 23323,
+      "name": "Mr. House, President and CEO",
+      "decks": 23628,
       "rank": 46
     },
     {
       "name": "Caesar, Legion's Emperor",
-      "decks": 23307,
+      "decks": 23617,
       "rank": 47
     },
     {
       "name": "Ygra, Eater of All",
-      "decks": 23263,
+      "decks": 23588,
       "rank": 48
     },
     {
-      "name": "Wilhelt, the Rotcleaver",
-      "decks": 23133,
+      "name": "Arcades, the Strategist",
+      "decks": 23563,
       "rank": 49
     },
     {
       "name": "Oloro, Ageless Ascetic",
-      "decks": 23126,
+      "decks": 23500,
       "rank": 50
     },
     {
-      "name": "Flubs, the Fool",
-      "decks": 23031,
+      "name": "Wilhelt, the Rotcleaver",
+      "decks": 23378,
       "rank": 51
     },
     {
-      "name": "Tidus, Yuna's Guardian",
-      "decks": 22998,
+      "name": "Flubs, the Fool",
+      "decks": 23331,
       "rank": 52
     },
     {
-      "name": "Breya, Etherium Shaper",
-      "decks": 22937,
+      "name": "Kinnan, Bonder Prodigy",
+      "decks": 23270,
       "rank": 53
     },
     {
-      "name": "The Necrobloom",
-      "decks": 22834,
+      "name": "Breya, Etherium Shaper",
+      "decks": 23254,
       "rank": 54
     },
     {
       "name": "Meren of Clan Nel Toth",
-      "decks": 22770,
+      "decks": 23102,
       "rank": 55
     },
     {
-      "name": "Kinnan, Bonder Prodigy",
-      "decks": 22729,
+      "name": "The Necrobloom",
+      "decks": 22996,
       "rank": 56
     },
     {
-      "name": "Teysa Karlov",
-      "decks": 21962,
+      "name": "The Wandering Minstrel",
+      "decks": 22518,
       "rank": 57
     },
     {
-      "name": "Zurgo Stormrender",
-      "decks": 21906,
+      "name": "Avatar Aang",
+      "decks": 22499,
       "rank": 58
     },
     {
-      "name": "The Wandering Minstrel",
-      "decks": 21831,
+      "name": "Zurgo Stormrender",
+      "decks": 22403,
       "rank": 59
     },
     {
-      "name": "Zhulodok, Void Gorger",
-      "decks": 21788,
+      "name": "Felothar the Steadfast",
+      "decks": 22382,
       "rank": 60
     },
     {
-      "name": "Felothar the Steadfast",
-      "decks": 21781,
+      "name": "Terra, Herald of Hope",
+      "decks": 22354,
       "rank": 61
     },
     {
-      "name": "Atla Palani, Nest Tender",
-      "decks": 21765,
+      "name": "Korvold, Fae-Cursed King",
+      "decks": 22256,
       "rank": 62
     },
     {
-      "name": "Korvold, Fae-Cursed King",
-      "decks": 21741,
+      "name": "Teysa Karlov",
+      "decks": 22216,
       "rank": 63
     },
     {
-      "name": "Avatar Aang",
-      "decks": 21710,
+      "name": "Atla Palani, Nest Tender",
+      "decks": 22161,
       "rank": 64
     },
     {
-      "name": "Tom Bombadil",
-      "decks": 21580,
+      "name": "Zhulodok, Void Gorger",
+      "decks": 22099,
       "rank": 65
     },
     {
-      "name": "Gishath, Sun's Avatar",
-      "decks": 21526,
+      "name": "Betor, Ancestor's Voice",
+      "decks": 21983,
       "rank": 66
     },
     {
-      "name": "Terra, Herald of Hope",
-      "decks": 21440,
+      "name": "Tom Bombadil",
+      "decks": 21862,
       "rank": 67
     },
     {
-      "name": "Queen Marchesa",
-      "decks": 21298,
+      "name": "Auntie Ool, Cursewretch",
+      "decks": 21767,
       "rank": 68
     },
     {
-      "name": "Betor, Ancestor's Voice",
-      "decks": 21247,
+      "name": "Queen Marchesa",
+      "decks": 21761,
       "rank": 69
     },
     {
-      "name": "Shorikai, Genesis Engine",
-      "decks": 21201,
+      "name": "Gishath, Sun's Avatar",
+      "decks": 21687,
       "rank": 70
     },
     {
       "name": "Choco, Seeker of Paradise",
-      "decks": 21073,
+      "decks": 21548,
       "rank": 71
     },
     {
       "name": "Urza, Lord High Artificer",
-      "decks": 21043,
+      "decks": 21428,
       "rank": 72
     },
     {
-      "name": "Auntie Ool, Cursewretch",
-      "decks": 21027,
+      "name": "Shorikai, Genesis Engine",
+      "decks": 21425,
       "rank": 73
     },
     {
-      "name": "Arabella, Abandoned Doll",
-      "decks": 20956,
+      "name": "Kotis, the Fangkeeper",
+      "decks": 21234,
       "rank": 74
     },
     {
       "name": "Helga, Skittish Seer",
-      "decks": 20873,
+      "decks": 21227,
       "rank": 75
     },
     {
-      "name": "Go-Shintai of Life's Origin",
-      "decks": 20779,
+      "name": "Kilo, Apogee Mind",
+      "decks": 21210,
       "rank": 76
     },
     {
-      "name": "Kotis, the Fangkeeper",
-      "decks": 20758,
+      "name": "Terra, Magical Adept",
+      "decks": 21143,
       "rank": 77
     },
     {
-      "name": "Terra, Magical Adept",
-      "decks": 20643,
+      "name": "Sisay, Weatherlight Captain",
+      "decks": 20959,
       "rank": 78
     },
     {
       "name": "K'rrik, Son of Yawgmoth",
-      "decks": 20604,
+      "decks": 20885,
       "rank": 79
     },
     {
-      "name": "Zaxara, the Exemplary",
-      "decks": 20521,
+      "name": "Go-Shintai of Life's Origin",
+      "decks": 20840,
       "rank": 80
     },
     {
-      "name": "Kilo, Apogee Mind",
-      "decks": 20492,
+      "name": "Arabella, Abandoned Doll",
+      "decks": 20808,
       "rank": 81
     },
     {
-      "name": "Sisay, Weatherlight Captain",
-      "decks": 20386,
+      "name": "Zaxara, the Exemplary",
+      "decks": 20671,
       "rank": 82
     },
     {
       "name": "The First Sliver",
-      "decks": 20179,
+      "decks": 20520,
       "rank": 83
     },
     {
-      "name": "Xyris, the Writhing Storm",
-      "decks": 19963,
+      "name": "Norman Osborn",
+      "decks": 20342,
       "rank": 84
     },
     {
-      "name": "Ghyrson Starn, Kelermorph",
-      "decks": 19927,
+      "name": "Ragost, Deft Gastronaut",
+      "decks": 20197,
       "rank": 85
     },
     {
-      "name": "Norman Osborn",
-      "decks": 19768,
+      "name": "Xyris, the Writhing Storm",
+      "decks": 20144,
       "rank": 86
     },
     {
-      "name": "Ragost, Deft Gastronaut",
-      "decks": 19707,
+      "name": "Hope Estheim",
+      "decks": 20056,
       "rank": 87
     },
     {
-      "name": "Hope Estheim",
-      "decks": 19489,
+      "name": "Ghyrson Starn, Kelermorph",
+      "decks": 19962,
       "rank": 88
     },
     {
-      "name": "Eriette of the Charmed Apple",
-      "decks": 19344,
+      "name": "Witherbloom, the Balancer",
+      "decks": 19536,
       "rank": 89
     },
     {
-      "name": "Henzie \"Toolbox\" Torre",
-      "decks": 18986,
+      "name": "Eriette of the Charmed Apple",
+      "decks": 19528,
       "rank": 90
     },
     {
-      "name": "Captain N'ghathrod",
-      "decks": 18941,
+      "name": "High Perfect Morcant",
+      "decks": 19239,
       "rank": 91
     },
     {
-      "name": "Witherbloom, the Balancer",
-      "decks": 18791,
+      "name": "Henzie \"Toolbox\" Torre",
+      "decks": 19173,
       "rank": 92
     },
     {
-      "name": "Urtet, Remnant of Memnarch",
-      "decks": 18766,
+      "name": "Captain N'ghathrod",
+      "decks": 19164,
       "rank": 93
     },
     {
-      "name": "Omnath, Locus of Creation",
-      "decks": 18749,
+      "name": "Urtet, Remnant of Memnarch",
+      "decks": 19076,
       "rank": 94
     },
     {
-      "name": "High Perfect Morcant",
-      "decks": 18744,
+      "name": "Omnath, Locus of Creation",
+      "decks": 18967,
       "rank": 95
     },
     {
       "name": "Voja, Jaws of the Conclave",
-      "decks": 18580,
+      "decks": 18716,
       "rank": 96
     },
     {
-      "name": "Alela, Cunning Conqueror",
-      "decks": 18238,
+      "name": "Jin Sakai, Ghost of Tsushima",
+      "decks": 18662,
       "rank": 97
     },
     {
       "name": "Magda, Brazen Outlaw",
-      "decks": 18223,
+      "decks": 18472,
       "rank": 98
     },
     {
       "name": "Obeka, Splitter of Seconds",
-      "decks": 18153,
+      "decks": 18432,
       "rank": 99
     },
     {
-      "name": "Marneus Calgar",
-      "decks": 18007,
+      "name": "Alela, Cunning Conqueror",
+      "decks": 18413,
       "rank": 100
     }
   ]
